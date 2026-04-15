@@ -1,0 +1,64 @@
+/* Configuración general */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f0f4f8;
+    color: #2d3436;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+/* Contenedor principal */
+.container {
+    background-color: white;
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    max-width: 500px;
+    text-align: center;
+}
+
+/* Título */
+h1 {
+    color: #0984e3; /* Azul hielo */
+    font-size: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+/* Párrafo */
+p {
+    line-height: 1.6;
+    color: #636e72;
+    margin-bottom: 1.5rem;
+}
+
+/* Imagen y bloque visual */
+.visual-block img {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    transition: transform 0.3s ease;
+}
+
+.visual-block img:hover {
+    transform: scale(1.02);
+}
+
+/* Botón estilizado */
+.btn {
+    display: inline-block;
+    margin-top: 1.5rem;
+    padding: 12px 30px;
+    background-color: #e17055; /* Naranja fuego */
+    color: white;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: bold;
+    transition: background 0.3s ease;
+}
+
+.btn:hover {
+    background-color: #d63031;
+}
